@@ -23,18 +23,12 @@
 <a href="https://vjudge.net/user/Swapnil_Sylhety"><img src="https://img.shields.io/badge/VJudge-Swapnil__Sylhety-9B870C?style=for-the-badge" alt="VJudge"></a>
 </p>
 
-# 💻 Used Programming Tools:
-<a href="https://en.wikipedia.org/wiki/C_(programming_language)">
-  <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C">
-</a>
+# 💻 Favourite Programming Tools:
 <a href="https://en.wikipedia.org/wiki/C++">
   <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++">
 </a>
 <a href="https://en.wikipedia.org/wiki/Python_(programming_language)">
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-</a>
-<a href="https://en.wikipedia.org/wiki/Java_(programming_language)">
-  <img src="https://img.shields.io/badge/java-8B0000?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
 </a>
 <a href="https://en.wikipedia.org/wiki/HTML5">
   <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
