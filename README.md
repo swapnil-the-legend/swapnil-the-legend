@@ -36,7 +36,7 @@
 
 # 📊 My Activities:
 
-[![Swapnil's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=swapnil-the-legend&theme=dracula)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Swapnil's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=swapnil-the-legend&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=swapnil-the-legend&theme=black-ice&hide_border=true" alt="GitHub Streak Stats">
