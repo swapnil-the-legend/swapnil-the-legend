@@ -16,7 +16,7 @@
 
 # 🙋 About Me:
 - 🎓 &nbsp;Student of CSE at Leading University, Sylhet
-- 💻 &nbsp;General Member of Steering Committee 2026-27, Leading University Computer Club
+- 🔭 &nbsp;General Member of Steering Committee 2026-27, Leading University Computer Club
 - 🎮 &nbsp;Former Member of Garena Free Fire Bangladesh Official Group (2022-2026)
 
 # 🤝 Connect with Me:
@@ -28,7 +28,7 @@
 <a href="https://vjudge.net/user/Swapnil_Sylhety"><img src="https://img.shields.io/badge/VJudge-Swapnil__Sylhety-9B870C?style=for-the-badge" alt="VJudge"></a>
 </p>
 
-# 👨‍💻 Favourite Programming Tools:
+# 💻 Favourite Programming Tools:
 <a href="https://en.wikipedia.org/wiki/C++">
   <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++">
 </a>
