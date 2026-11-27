@@ -14,7 +14,12 @@
   <img src="https://komarev.com/ghpvc/?username=swapnil-the-legend&color=0e75b6&style=for-the-badge&label=Profile+Views">
 </p>
 
-# 🤝 Connect with me:
+# 🙋 About Me:
+- 🎓 &nbsp;Student of CSE at Leading University, Sylhet
+- 💻 &nbsp;General Member of Steering Committee 2026-27, Leading University Computer Club
+- 🎮 &nbsp;Former Member of Garena Free Fire Bangladesh Official Group (2022-2026)
+
+# 🤝 Connect with Me:
 <p> 
 <a href="https://youtube.com/@SWAPNILCRAFT18"><img src="https://img.shields.io/badge/My_Gaming_Channel-SWAPNILCRAFT-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="VJudge"></a>
 <a href="https://codeforces.com/profile/swapnil_sylhety"><img src="https://img.shields.io/badge/Codeforces-swapnil__sylhety-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"></a>
