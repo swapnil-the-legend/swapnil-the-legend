@@ -7,7 +7,7 @@
 </h1>
 
 <h4 align="center">
-  Professional Gamer | Competitive Programmer | Problem Solver | UI/UX Designer
+  Professional Gamer | Competitive Programmer | Problem Solver
 </h4>
 
 <p align="center">
