@@ -26,6 +26,7 @@
 <a href="https://codechef.com/users/swapnilsylhety"><img src="https://img.shields.io/badge/CodeChef-swapnilsylhety-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"></a>
 <a href="https://hackerrank.com/profile/Swapnil_Sylhety"><img src="https://img.shields.io/badge/HackerRank-Swapnil__Sylhety-006400?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
 <a href="https://vjudge.net/user/Swapnil_Sylhety"><img src="https://img.shields.io/badge/VJudge-Swapnil__Sylhety-9B870C?style=for-the-badge" alt="VJudge"></a>
+<a href="https://serious-oj.com/user/swapnil_sylhety"><img src="https://img.shields.io/badge/SeriousOJ-swapnil__sylhety-800080?style=for-the-badge" alt="SeriousOJ"></a>
 </p>
 
 # 💻 Favourite Programming Tools:
