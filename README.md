@@ -17,7 +17,7 @@
 # 🙋 About Me:
 - 🎓 &nbsp;Student of CSE at Leading University, Sylhet
 - 🔭 &nbsp;General Member of Steering Committee 2026-27, Leading University Computer Club
-- 🎮 &nbsp;Former Member of Garena Free Fire Bangladesh Official Group (2022-2026)
+- 🎮 &nbsp;Member of Garena Free Fire Bangladesh Official Group (2022-Present)
 
 # 🤝 Connect with Me:
 <p> 
